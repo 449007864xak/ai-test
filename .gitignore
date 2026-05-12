@@ -1,0 +1,37 @@
+# Godot 4+ specific ignores
+.godot/
+/android/
+
+# C# / .NET build outputs
+.mono/
+obj/
+bin/
+*.dll
+*.pdb
+*.deps.json
+*.runtimeconfig.json
+*.csproj.AssemblyReference.cache
+*.csproj.FileListAbsolute.txt
+*.csproj.Up2Date
+*.GeneratedMSBuildEditorConfig.editorconfig
+*.AssemblyInfo.cs
+*.AssemblyInfoInputs.cache
+*.assets.cache
+*.genruntimeconfig.cache
+project.nuget.cache
+project.assets.json
+*.csproj.nuget.dgspec.json
+*.csproj.nuget.g.props
+*.csproj.nuget.g.targets
+
+# IDE
+.vs/
+.vscode/
+*.suo
+*.user
+*.userosscache
+*.sln.docstates
+
+# OS
+.DS_Store
+Thumbs.db
